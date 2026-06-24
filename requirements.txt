@@ -1,0 +1,7 @@
+# Gesture Controlled Arcade Game — dependencies
+# Recommended: Python 3.11.x  (MediaPipe legacy `solutions` API targets 3.11)
+
+opencv-python==4.10.0.84
+mediapipe==0.10.9
+pygame==2.6.1
+numpy==1.26.4

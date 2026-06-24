@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# MediaPipe downloaded models
+*.task
+models/
+
+# Captured media / demo output
+captures/
+*.avi
+*.mp4
+*.png
+*.jpg
+!docs/**/*.png
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
